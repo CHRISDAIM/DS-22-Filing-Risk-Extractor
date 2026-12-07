@@ -1,0 +1,64 @@
+{
+  "filings": {
+    "apple": {
+      "section_words": 9788,
+      "literal_baseline_words": 12086,
+      "paragraphs": 109,
+      "anchor_found": true,
+      "theme_counts": {
+        "cybersecurity": 4,
+        "regulatory": 21,
+        "supply": 29,
+        "competition": 20,
+        "macro": 10,
+        "environment": 6
+      }
+    },
+    "msft": {
+      "section_words": 10681,
+      "literal_baseline_words": 4,
+      "paragraphs": 82,
+      "anchor_found": true,
+      "theme_counts": {
+        "cybersecurity": 13,
+        "regulatory": 25,
+        "supply": 9,
+        "competition": 28,
+        "macro": 4,
+        "environment": 5
+      }
+    },
+    "goog": {
+      "section_words": 12270,
+      "literal_baseline_words": 17124,
+      "paragraphs": 151,
+      "anchor_found": true,
+      "theme_counts": {
+        "cybersecurity": 10,
+        "regulatory": 53,
+        "supply": 12,
+        "competition": 23,
+        "macro": 4,
+        "environment": 5
+      }
+    }
+  },
+  "scope": "section extraction with keyword triage; no clause-level gold set",
+  "sources": {
+    "apple.html": {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "sha256": "cc2aafa88657467f10da37e62b603270199176ac19e44a33535384abba23a7b2",
+      "bytes": 1503889
+    },
+    "msft.html": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "sha256": "aef7c75940e36b54aa625631dc97f0c9e003811f4e81becb0da2cf0a479c1dc8",
+      "bytes": 6861020
+    },
+    "goog.html": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+      "sha256": "e8cc2695b68216fb581151b4218d244b383d7fb9ea93205b0c7342a3fffb7dd5",
+      "bytes": 2528453
+    }
+  }
+}
